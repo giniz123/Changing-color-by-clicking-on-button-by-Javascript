@@ -1,0 +1,14 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  padding: 0.8rem;
+  border-radius: 7px;
+  border: none;
+  color: whitesmoke;
+  background: navy;
+}
